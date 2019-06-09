@@ -1,6 +1,6 @@
-Welcome to the project wiki!
-Документация
-Reverai edited this page 1 hour ago · 4 revisions
+
+# Документация
+__Reverai edited this page 1 hour ago · 4 revisions
 Требование к системе
 ОС - строго Ubuntu 14.04lts
 vCPU - не меньше 2 ядер
